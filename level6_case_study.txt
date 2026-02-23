@@ -1,0 +1,78 @@
+STRANGER THINGS — LEVEL 6 CASE STUDY
+Business Analytics Challenge
+
+================================================================================
+COMPANY OVERVIEW
+================================================================================
+
+TechVista Solutions is a mid-sized technology consulting firm facing strategic
+decisions about market expansion and operational efficiency.
+
+Current Situation:
+- Annual Revenue: $12.5M
+- Employee Count: 85
+- Primary Markets: Healthcare IT, Financial Services
+- Growth Rate: 8% YoY (industry average: 15%)
+
+================================================================================
+KEY BUSINESS CHALLENGES
+================================================================================
+
+1. DECLINING MARKET SHARE
+   - Lost 3 major clients in the past 18 months
+   - Competitors offering AI-powered solutions
+   - Customer satisfaction scores dropped from 4.2 to 3.7/5
+
+2. OPERATIONAL INEFFICIENCIES
+   - Project delivery delays increased by 25%
+   - Employee utilization rate: 62% (target: 75%)
+   - High employee turnover in technical roles (18% annually)
+
+3. STRATEGIC DECISION POINTS
+   - Should the company invest $2M in AI/ML capabilities?
+   - Expand to new geographic markets vs. deepen existing markets?
+   - Build internal training programs vs. hire experienced talent?
+
+================================================================================
+FINANCIAL DATA (Last 3 Years)
+================================================================================
+
+Year 1: Revenue $10.2M, COGS $6.1M, Operating Expenses $3.2M
+Year 2: Revenue $11.8M, COGS $7.0M, Operating Expenses $3.8M
+Year 3: Revenue $12.5M, COGS $7.8M, Operating Expenses $4.1M
+
+Customer Acquisition Cost increased from $8K to $15K per client.
+Average Project Value decreased from $180K to $145K.
+
+================================================================================
+MARKET RESEARCH FINDINGS
+================================================================================
+
+- 67% of clients prefer vendors with AI/ML expertise
+- New market segments show 22% annual growth potential
+- Competition has increased by 40% in core markets
+- Demand for cloud migration services up 180%
+
+================================================================================
+YOUR TASK
+================================================================================
+
+Prepare a strategic recommendation presentation that addresses:
+
+1. Analysis of current business performance
+2. Root cause analysis of key challenges
+3. Data-driven strategic recommendations
+4. Implementation roadmap with priorities
+5. Expected outcomes and success metrics
+
+Your presentation will be evaluated on:
+- Quality of data analysis
+- Clarity of recommendations
+- Feasibility of proposed solutions
+- Professional presentation quality
+
+Format: PowerPoint/PDF
+Recommended slides: 10-15
+Time limit for presentation: 10 minutes
+
+Good luck!

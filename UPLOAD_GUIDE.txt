@@ -1,0 +1,53 @@
+🚀 STRANGER THINGS — UPLOAD GUIDE
+
+ALL FILES IN ONE FOLDER - NO SUBFOLDERS!
+
+═══════════════════════════════════════════════════════════
+
+STEP 1: Create GitHub Repo
+1. Go to github.com
+2. Click "+" → "New repository"
+3. Name: stranger-things
+4. Select PUBLIC
+5. Click "Create repository"
+
+STEP 2: Upload ALL Files
+1. Click "uploading an existing file"
+2. Select ALL 14 files from this folder
+3. Drag them into GitHub
+4. Wait for upload
+5. Click "Commit changes"
+
+STEP 3: Deploy on Streamlit
+1. Go to share.streamlit.io
+2. Sign in with GitHub
+3. Click "New app"
+4. Repository: YOUR-USERNAME/stranger-things
+5. Branch: main
+6. Main file: app.py
+7. Click "Deploy!"
+
+STEP 4: Share URL
+Your app: https://stranger-things-heist.streamlit.app
+Share this with participants!
+
+═══════════════════════════════════════════════════════════
+
+FILES TO UPLOAD (14 total):
+✅ app.py
+✅ database.py
+✅ grading.py
+✅ requirements.txt
+✅ level1_employees_dirty.csv
+✅ level1_solution.csv
+✅ level2_financial_data.csv
+✅ level2_kpi_template.xlsx
+✅ level4_suppliers.csv
+✅ level5_forecast.csv
+✅ level6_case_study.txt
+✅ README.md
+✅ UPLOAD_GUIDE.txt
+✅ CHANGES.txt
+
+IMPORTANT: Change organizer password after deployment!
+In GitHub → app.py → search "admin123" → replace with your password

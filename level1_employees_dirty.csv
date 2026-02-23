@@ -1,0 +1,46 @@
+emp_id,name,dept,salary,email,phone,hire_date,status
+28,Diya Mehta,IT Dept,-5991.0,diya@company,9954123726,2020/02/18,Inactive
+26,Aarav Kumar,IT,27925.0,aarav@company.com,9719427356,2020/08/19,Active
+10,Priya Sen,Sales,26787.0,priya@company.com,9785420686,2020-09-05,Active
+32,Kabir Joshi,HR,,kabir@company.com,,2019/03/13,Inactive
+5,Krishna Iyer,Operations,76145.0,krishna@company.com,9454757867,2023-04-13,active
+13,Sai Reddy,Hr Department,91875.0,sai@company.com,9090879988,2021/11/18,Inactive
+38,Aarav Kumar,sales dept,,aarav@company.com,  9198384544  ,2018-04-21,ACTIVE
+14,Priya Sen,IT,34730.0,priya@company.com,9889647541,30/06/2019,ACTIVE
+1,Sai Reddy,IT,45479.0,sai@company.com,9204254985,2021-09-26,Active
+41,Sai Reddy,Finance,58220.0,sai@company.com,  9821004830  ,2018-08-19,Inactive
+18,Arjun Singh,sales dept,43736.0,arjun@company.com,937220012,2020-08-29,Active
+8,Reyansh Gupta,Finance,59110.0,reyansh@company.com,9757959048,2018/08/10,Active
+29,Isha Verma,IT Dept,61501.0,isha@company.com,9780733268,12-28-2022,active
+28,Reyansh Gupta,Sales,-7521.0,reyansh@company.com,979801229,01-08-2018,Inactive
+1,Rohan Nair,IT Dept,-5980.0,rohan@company.com,9700372974,2020/07/20,Inactive
+17,  Kabir Joshi  ,IT Dept,,kabir@company.com,9311291532,2018/01/02,active
+39,Rohan Nair,Operations,54723.0,rohan@company.com,,2022/02/22,active
+12,Ishaan Rao,information technology,,ishaan@company.com,9094248669,10-08-2021,Active
+13,Arjun Singh,HR,54859.0,arjun@company.com,  9293884730  ,2020-10-05,Active
+2,Ananya Das,human resources,-7930.0,ananya@company.com,9813583866,08-13-2020,active
+36,Aditya Patel,sales dept,,aditya@company.com,,2023/03/29,ACTIVE
+33,Sai Reddy,hr,88105.0,sai@company.com,9707305484,01-28-2020,ACTIVE
+45,Aditya Patel,hr,94215.0,aditya@company.com,9822155383,09/03/2020,active
+13,Diya Mehta,sales dept,67408.0,diya@company.com,9831386915,2022/11/30,Active
+35,Priya Sen,human resources,61929.0,priya@company.com,9198993075,2022/06/02,Inactive
+43,Ananya Das,HR,60244.0,ananya@company.com,9382927841,2022/02/23,Active
+6,Priya Sen,IT Dept,78697.0,priya@company.com,,05-29-2018,Inactive
+16,Priya Sen,IT Dept,91831.0,priya@company.com,9764260035,02/07/2022,active
+1,Priya Sen,IT,-6711.0,priya@company.com,,05-17-2022,Active
+23,Krishna Iyer,information technology,77940.0,krishna@company.com,994713780,2019-11-04,active
+22,Vivaan Sharma,ops,51404.0,vivaan@company.com,,13/03/2022,Active
+42,Ananya Das,FINANCE,75685.0,ananya@company.com,9890334080,2021-09-12,Inactive
+10,Vivaan Sharma,human resources,76872.0,vivaan@company.com,9244561541,08-09-2021,Active
+15,Ananya Das,sales dept,34893.0,ananya@company.com,,2020/12/07,ACTIVE
+19,Reyansh Gupta,hr,75392.0,reyansh@company.com,980719461,2019-12-14,Active
+37,Priya Sen,Sales,32973.0,priya@company.com,9422390435,09/03/2019,ACTIVE
+9,Sai Reddy,it,64801.0,sai@company.com,9061567352,07-22-2020,Active
+24,Ishaan Rao,HR,94508.0,ishaan@company.com,9286991288,04/11/2019,Active
+25,Krishna Iyer,Hr Department,42127.0,krishna@company.com,9095965227,2021-05-19,active
+44,Sai Reddy,Hr Department,81155.0,sai@company.com,9205934624,2021-10-10,active
+15,Aanya Shah,IT,-8128.0,aanya@company.com,  9113671459  ,09/12/2020,ACTIVE
+5,Aanya Shah,it,80801.0,aanya@company.com,  9174061058  ,2022/10/10,Inactive
+34,Aarav Kumar,sales dept,50217.0,aarav@company.com,  9665332520  ,2019/06/02,Inactive
+3,Diya Mehta,Hr Department,40658.0,diya@company.com,  9325981522  ,2019/02/15,ACTIVE
+30,Ishaan Rao,IT,-5459.0,ishaan@company.com,9198646992,08-16-2022,active

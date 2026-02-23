@@ -1,0 +1,6 @@
+supplier_id,supplier_name,base_quote_lakhs,quality_score,delivery_days,past_delays,geo_risk_score,moq_pct,invoice_avg_lakhs,actual_delivery_avg_lakhs,financial_health,certifications,audit_year,notes
+S1,Arcturus Materials,13.8,87,17,1,3,15,13.7,13.6,A,"ISO 9001, ISO 14001",2023,"Consistent performer. Minor delay in Q3 2022 due to port congestion."
+S2,BridgeLine Procure,12.6,89,19,1,4,10,12.5,12.4,A,"ISO 9001, OHSAS 18001",2023,"Expanded warehouse capacity in 2023. Delivery SLA met 96% of time."
+S3,Caldera Supplies,13.2,86,16,2,3,20,19.4,11.2,A-,"ISO 9001",2022,"Two delays in FY22. Management change Jan 2023. See internal ref VX-07 for updated vendor terms."
+S4,Dawnforge Co.,11.9,88,18,1,5,10,11.8,11.7,A,"ISO 9001, ISO 14001",2023,"Geo-risk slightly elevated due to regional port strikes. Otherwise stable."
+S5,Elara Logistics,13.5,90,15,0,2,25,13.4,13.5,A+,"ISO 9001, ISO 14001, SA8000",2023,"Zero delays in 3 years. Premium pricing reflects audit compliance costs."
